@@ -1,0 +1,10 @@
+{
+  "name": "Wareflow · Media & PDF Optimizer",
+  "short_name": "WF Optimizer",
+  "description": "Split 2-image spool PDFs (Tag + Material), compress photos to <=30KB and optimize PDFs offline.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090D16",
+  "theme_color": "#0F172A",
+  "orientation": "portrait"
+}
